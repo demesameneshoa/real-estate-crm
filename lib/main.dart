@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Temer Properties',
+      title: 'Ahadubit CRM',
       theme: ThemeData(primarySwatch: Colors.blue),
       home: const SplashScreen(),
     );
